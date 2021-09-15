@@ -1,4 +1,4 @@
-Welcome to the artcoag wiki!
+Welcome to the ArtCoag wiki!
 * [Heroku]() To be added
 * [MVP List](MVP-List)
 * [Database Schema](Database-Schema)
