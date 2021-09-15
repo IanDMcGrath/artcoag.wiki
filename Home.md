@@ -1,6 +1,6 @@
 Welcome to the artcoag wiki!
 * [Heroku]() To be added
-* [MVP List](https://github.com/IanDMcGrath/artcoag/wiki/MVP-List)
+* [MVP List](MVP-List)
 * [Database Schema](https://github.com/IanDMcGrath/artcoag/wiki/Database-Schema)
 * [Sample State](https://github.com/IanDMcGrath/artcoag/wiki/Sample-State)
 * [Frontend Routes and Components](https://github.com/IanDMcGrath/artcoag/wiki/Frontend-Routes-and-Components)
