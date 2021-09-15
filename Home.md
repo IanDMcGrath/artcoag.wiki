@@ -1,5 +1,5 @@
 Welcome to the artcoag wiki!
-* [Heroku]() Too be added
+* [Heroku]() To be added
 * [MVP List](https://github.com/IanDMcGrath/artcoag/wiki/MVP-List)
 * [Database Schema](https://github.com/IanDMcGrath/artcoag/wiki/Database-Schema)
 * [Sample State](https://github.com/IanDMcGrath/artcoag/wiki/Sample-State)
