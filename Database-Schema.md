@@ -10,5 +10,17 @@ session_token | string | not null, indexed, unique
 created_at | datetime | not null
 updated_at | datetime | not null
 
-## Art
+## Arts
 Column name | type | constraints
+----------- | ---- | -----------
+id | integer | not null, primary key
+
+## Comments
+Column name | type | contraints
+----------- | ---- | ----------
+id | integer | not null, primary key
+
+## Blogs
+Column name | type | contraints
+----------- | ---- | ----------
+id | integer | not null, primary key
