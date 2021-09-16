@@ -27,4 +27,8 @@ Column name | type | contraints
 ----------- | ---- | ----------
 id | integer | not null, primary key
 
-## 
+## WorkCriterias
+Column name | type | contraints
+----------- | ---- | ----------
+id | integer | not null, primary key
+username | string | not null, indexed, unique
