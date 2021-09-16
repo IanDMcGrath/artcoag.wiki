@@ -1,6 +1,6 @@
 [Home](Home)
 
-column name | data type | details
+column name | type | constraints
 ---|---|---
 id | integer | not null, primary key
 username | string | not null, indexed, unique
