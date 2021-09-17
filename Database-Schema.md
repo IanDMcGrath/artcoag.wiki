@@ -1,7 +1,7 @@
 [Home](Home)
 ## Users
-column name | type | constraints
------------ | ---- | -----------
+column name | data type | details
+----------- | --------- | -------
 id | integer | not null, primary key
 username | string | not null, indexed, unique
 email | string | not null, indexed, unique
@@ -13,22 +13,22 @@ created_at | datetime | not null
 updated_at | datetime | not null
 
 ## Arts
-Column name | type | constraints
------------ | ---- | -----------
+column name | data type | details
+----------- | --------- | -------
 id | integer | not null, primary key
 
 ## Comments
-Column name | type | contraints
------------ | ---- | ----------
+column name | data type | details
+----------- | --------- | -------
 id | integer | not null, primary key
 
 ## Blogs
-Column name | type | contraints
------------ | ---- | ----------
+column name | data type | details
+----------- | --------- | -------
 id | integer | not null, primary key
 
 ## WorkCriterias
-Column name | type | contraints
------------ | ---- | ----------
+column name | data type | details
+----------- | --------- | -------
 id | integer | not null, primary key
 username | string | not null, indexed, unique
