@@ -52,6 +52,7 @@
 * belongs to artist
 * has many likes
 * has many comments
+* has many art_softwares
 
 ## Comments
 **column name** | **data type** | **details**
@@ -96,6 +97,16 @@
 * join table
 * belongs to liker
 * belongs to blog
+
+## ReviewLikes
+**column name** | **data type** | **details**
+----------- | --------- | -------
+`id` | integer | null false, primary key
+`liker_id` | integer | null false, indexed
+`review_id` | integer | null false, indexed
+* join table
+* belongs to liker
+* belongs to review
 
 ## Rating
 **column name** | **data type** | **details**
@@ -184,5 +195,14 @@
 `name` | string | null false
 `url` | string | null false
 `icon_img_url` | string | null false
+* has many art_softwares
 
-
+## ArtSoftwares
+**column name** | **data type** | **details**
+----------- | --------- | -------
+`id` | integer | null false, primary key
+`art_id` | integer | null false, indexed
+`software_id` | integer | null false, indexed
+* join table
+* belongs to softwares
+* belongs to arts
