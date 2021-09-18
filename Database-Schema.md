@@ -1,6 +1,6 @@
 [Home](Home)
 ## Users
-column name | data type | details
+**column name** | **data type** | **details**
 ----------- | --------- | -------
 id | integer | not null, primary key
 username | string | not null, indexed, unique
@@ -12,7 +12,7 @@ created_at | datetime | not null
 updated_at | datetime | not null
 
 ## About
-column name | data type | details
+**column name** | **data type** | **details**
 ----------- | --------- | -------
 id | integer | not null, primary key
 owner_id | integer | not null, indexed, unique
@@ -22,22 +22,22 @@ looking_for_work | bool | not null, default false
 body | text | 
 
 ## Arts
-column name | data type | details
+**column name** | **data type** | **details**
 ----------- | --------- | -------
 id | integer | not null, primary key
 
 ## Comments
-column name | data type | details
+**column name** | **data type** | **details**
 ----------- | --------- | -------
 id | integer | not null, primary key
 
 ## Blogs
-column name | data type | details
+**column name** | **data type** | **details**
 ----------- | --------- | -------
 id | integer | not null, primary key
 
 ## WorkCriterias
-column name | data type | details
+**column name** | **data type** | **details**
 ----------- | --------- | -------
 id | integer | not null, primary key
 username | string | not null, indexed, unique
