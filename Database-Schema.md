@@ -11,7 +11,7 @@
 `created_at` | datetime | null false
 `updated_at` | datetime | null false
 
-## About
+## Abouts
 **column name** | **data type** | **details**
 ----------- | --------- | -------
 `id` | integer | not null, primary key
@@ -27,19 +27,63 @@
 `id` | integer | null false, primary key
 `owner_id` | integer | null false, indexed
 `format` | bool | null false, default false
+`title` | string | null false, indexed
+`description` | text | 
+`url` | string | null false
+
+## Portfolios
+**column name** | **data type** | **details**
+----------- | --------- | -------
+`id` | integer | null false
+`owner_id` | integer | null false, indexed
+`artwork_id` | integer | null false, indexed
 
 ## Comments
 **column name** | **data type** | **details**
 ----------- | --------- | -------
 `id` | integer | null false, primary key
+`commenter_id` | integer | null false, indexed
+`post_id` | integer | null false, indexed
 
 ## Blogs
 **column name** | **data type** | **details**
 ----------- | --------- | -------
 `id` | integer | null false, primary key
+`owner_id` | integer | null false, indexed
+`title` | string | null false, indexed
+`category` | string | null false
+`body` | text | 
 
-## WorkCriterias
+## Carts
 **column name** | **data type** | **details**
 ----------- | --------- | -------
-`id` | integer | not null, primary key
-`username` | string | null false, indexed, unique
+`id` | integer | null false, primary key
+`owner_id` | integer | null false, indexed
+
+
+## Items
+**column name** | **data type** | **details**
+----------- | --------- | -------
+`id` | integer | null false, primary key
+`vendor_id` | integer | null false, indexed
+`amount` | integer | null false, indexed
+`category` | string | null false
+`title` | string | null false, indexed, unique true
+`description` | text | null false 
+
+
+## Magazines
+**column name** | **data type** | **details**
+----------- | --------- | -------
+`id` | integer | null false, primary key
+`owner_id` | integer | null false, indexed
+
+## Softwares
+**column name** | **data type** | **details**
+----------- | --------- | -------
+`id` | integer | null false, primary key
+`name` | string | null false
+`url` | string | null false
+`icon_img_url` | string | null false
+
+
