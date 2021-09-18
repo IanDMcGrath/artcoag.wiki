@@ -30,6 +30,8 @@
 `title` | string | null false, indexed
 `description` | text | 
 `url` | string | null false
+`created_at` | datetime | null false
+`updated_at` | datetime | null false
 
 ## Portfolios
 **column name** | **data type** | **details**
@@ -44,6 +46,8 @@
 `id` | integer | null false, primary key
 `commenter_id` | integer | null false, indexed
 `post_id` | integer | null false, indexed
+`created_at` | datetime | null false
+`updated_at` | datetime | null false
 
 ## ArtLikes
 **column name** | **data type** | **details**
@@ -74,7 +78,8 @@
 `reviewer_id` | integer | null false, indexed
 `item_id` | integer | null false, indexed
 `body` | text | null false
-
+`created_at` | datetime | null false
+`updated_at` | datetime | null false
 
 ## Blogs
 **column name** | **data type** | **details**
@@ -84,13 +89,14 @@
 `title` | string | null false, indexed
 `category` | string | null false
 `body` | text | 
+`created_at` | datetime | null false
+`updated_at` | datetime | null false
 
 ## Carts
 **column name** | **data type** | **details**
 ----------- | --------- | -------
 `id` | integer | null false, primary key
 `owner_id` | integer | null false, indexed
-
 
 ## Items
 **column name** | **data type** | **details**
@@ -101,13 +107,17 @@
 `category` | string | null false
 `title` | string | null false, indexed, unique true
 `description` | text | null false 
-
+`created_at` | datetime | null false
+`updated_at` | datetime | null false
 
 ## Magazines
 **column name** | **data type** | **details**
 ----------- | --------- | -------
 `id` | integer | null false, primary key
 `owner_id` | integer | null false, indexed
+`body` | text | null false
+`created_at` | datetime | null false
+`updated_at` | datetime | null false
 
 ## Softwares
 **column name** | **data type** | **details**
