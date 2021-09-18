@@ -59,7 +59,7 @@
 ----------- | --------- | -------
 `id` | integer | null false, primary key
 `commenter_id` | integer | null false, indexed
-`post_id` | integer | null false, indexed
+`posted_id` | integer | null false, polymorphic, indexed
 `parent_id` | integer | indexed
 `created_at` | datetime | null false
 `updated_at` | datetime | null false
@@ -78,35 +78,15 @@
 * belongs to follower
 * belongs to followee
 
-## ArtLikes
+## Likes
 **column name** | **data type** | **details**
 ----------- | --------- | -------
 `id` | integer | null false, primary key
 `liker_id` | integer | null false, indexed
-`art_id` | integer | null false, indexed
+`liked_id` | integer | null false, polymorphic, indexed
 * join table
 * belongs to liker
 * belongs to art
-
-~~## BlogLikes
-**column name** | **data type** | **details**
------------ | --------- | -------
-`id` | integer | null false, primary key
-`liker_id` | integer | null false, indexed
-`blog_id` | integer | null false, indexed
-* join table
-* belongs to liker
-* belongs to blog~~
-
-## ReviewLikes
-**column name** | **data type** | **details**
------------ | --------- | -------
-`id` | integer | null false, primary key
-`liker_id` | integer | null false, indexed
-`review_id` | integer | null false, indexed
-* join table
-* belongs to liker
-* belongs to review
 
 ## Rating
 **column name** | **data type** | **details**
