@@ -88,7 +88,7 @@
 * belongs to liker
 * belongs to art
 
-## BlogLikes
+~~## BlogLikes
 **column name** | **data type** | **details**
 ----------- | --------- | -------
 `id` | integer | null false, primary key
@@ -96,7 +96,7 @@
 `blog_id` | integer | null false, indexed
 * join table
 * belongs to liker
-* belongs to blog
+* belongs to blog~~
 
 ## ReviewLikes
 **column name** | **data type** | **details**
