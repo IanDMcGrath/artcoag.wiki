@@ -45,6 +45,37 @@
 `commenter_id` | integer | null false, indexed
 `post_id` | integer | null false, indexed
 
+## ArtLikes
+**column name** | **data type** | **details**
+----------- | --------- | -------
+`id` | integer | null false, primary key
+`liker_id` | integer | null false, indexed
+`art_id` | integer | null false, indexed
+
+## BlogLikes
+**column name** | **data type** | **details**
+----------- | --------- | -------
+`id` | integer | null false, primary key
+`liker_id` | integer | null false, indexed
+`blog_id` | integer | null false, indexed
+
+## Rating
+**column name** | **data type** | **details**
+----------- | --------- | -------
+`id` | integer | null false, primary key
+`rater_id` | integer | null false, indexed
+`item_id` | integer | null false, indexed
+`rating` | integer | null false
+
+## Review
+**column name** | **data type** | **details**
+----------- | --------- | -------
+`id` | integer | null false, primary key
+`reviewer_id` | integer | null false, indexed
+`item_id` | integer | null false, indexed
+`body` | text | null false
+
+
 ## Blogs
 **column name** | **data type** | **details**
 ----------- | --------- | -------
