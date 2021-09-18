@@ -39,6 +39,7 @@
 `id` | integer | null false
 `owner_id` | integer | null false, indexed
 `artwork_id` | integer | null false, indexed
+* join table
 
 ## Comments
 **column name** | **data type** | **details**
@@ -55,6 +56,7 @@
 `id` | integer | null false, primary key
 `liker_id` | integer | null false, indexed
 `art_id` | integer | null false, indexed
+* join table
 
 ## BlogLikes
 **column name** | **data type** | **details**
@@ -62,6 +64,7 @@
 `id` | integer | null false, primary key
 `liker_id` | integer | null false, indexed
 `blog_id` | integer | null false, indexed
+* join table
 
 ## Rating
 **column name** | **data type** | **details**
@@ -109,6 +112,14 @@
 `description` | text | null false 
 `created_at` | datetime | null false
 `updated_at` | datetime | null false
+
+## CartItems
+**column name** | **data type** | **details**
+----------- | --------- | -------
+`id` | integer | null false, primary key
+`cart_id` | integer | null false, indexed
+`item_id` | integer | null false, indexed
+* join table
 
 ## Magazines
 **column name** | **data type** | **details**
