@@ -17,11 +17,11 @@ state: {
       1: {id: 1, follower_id: 2, followee_id: 1}
     },
     softwares: {
-      1: {id: 1, name: "3DS Max", url: "https://www.autodesk.com/", icon_img_url: "https://www.pngfind.com/pngs/m/607-6078165_autodesk-3ds-max-3d-computer-graphics-computer-icons.png"
-    },
-      2: {id: 2, name: "ZBrush", url: "https://pixologic.com/", icon_img_url: "https://icons.iconarchive.com/icons/dakirby309/simply-styled/256/ZBrush-icon.png"}
+      1: {id: 1, name: "3DS Max", url: "https://www.autodesk.com/", icon_img_url: "https://www.pngfind.com/pngs/m/607-6078165_autodesk-3ds-max-3d-computer-graphics-computer-icons.png"},
+      2: {id: 2, name: "ZBrush", url: "https://pixologic.com/", icon_img_url: "https://icons.iconarchive.com/icons/dakirby309/simply-styled/256/ZBrush-icon.png"},
+      3: {id: 3, name: "Substance Designer", url: "https://www.substance3d.com/", icon_img_url: "https://cdn.iconscout.com/icon/free/png-64/adobe-substance-designer-2521751-2132643.png"}
   },
-  ui: {},
+  ui: {???},
   errors: {
     login: ["Invalid Username or Password"],
     artForm: ["Title cannot be blank"],
