@@ -1,2 +1,3 @@
 [Home](Home)
-# Routes
+# Frontend Routes
+- `/`
