@@ -61,6 +61,7 @@
 `commenter_id` | integer | null false, indexed
 `posted_id` | integer | null false, polymorphic, indexed
 `parent_id` | integer | indexed
+`body` | text | null false
 `created_at` | datetime | null false
 `updated_at` | datetime | null false
 * belongs to commenter
