@@ -88,6 +88,8 @@
 * belongs to liker
 * belongs to art
 
+## Stretch Goal Schema
+
 ## Rating
 **column name** | **data type** | **details**
 ----------- | --------- | -------
