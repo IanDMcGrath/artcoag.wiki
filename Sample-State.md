@@ -1,5 +1,5 @@
 [Home](Home)
-
+js```
 state: {
   entities: {
     users: {
@@ -29,3 +29,4 @@ state: {
   },
   session: { currentUserId: 1 }
 }
+```
