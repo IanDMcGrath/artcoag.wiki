@@ -23,6 +23,12 @@
 - `GET /api/users/:id/about` - returns an about
 - `PATCH /api/users/:id/about` - edits about
 
+### `comments`
+- `GET /api/arts/:artId/comments` - returns list of comments
+- `POST /api/arts/:artId/comments` - creates a comment
+- `PATCH /api/arts/:artId/comments/:id` - edits a comment
+- `DELETE /api/arts/:artId/comments/:id` - deletes a comment
+
 ### `follows`
 - `GET /api/users/:userId/follows/` - returns list of users (following :userId)
 - `POST /api/users/:userId/follows/` - creates a follow (current user follows :userId)
