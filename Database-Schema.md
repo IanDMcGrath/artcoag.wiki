@@ -88,6 +88,25 @@
 * belongs to liker
 * belongs to art
 
+## Softwares
+**column name** | **data type** | **details**
+----------- | --------- | -------
+`id` | integer | null false, primary key
+`name` | string | null false
+`url` | string | null false
+`icon_img_url` | string | null false
+* has many art_softwares
+
+## ArtSoftwares
+**column name** | **data type** | **details**
+----------- | --------- | -------
+`id` | integer | null false, primary key
+`art_id` | integer | null false, indexed
+`software_id` | integer | null false, indexed
+* join table
+* belongs to softwares
+* belongs to arts
+
 ## Stretch Goal Schema
 
 ## Rating
@@ -169,22 +188,3 @@
 `created_at` | datetime | null false
 `updated_at` | datetime | null false
 * belongs to owner
-
-## Softwares
-**column name** | **data type** | **details**
------------ | --------- | -------
-`id` | integer | null false, primary key
-`name` | string | null false
-`url` | string | null false
-`icon_img_url` | string | null false
-* has many art_softwares
-
-## ArtSoftwares
-**column name** | **data type** | **details**
------------ | --------- | -------
-`id` | integer | null false, primary key
-`art_id` | integer | null false, indexed
-`software_id` | integer | null false, indexed
-* join table
-* belongs to softwares
-* belongs to arts
