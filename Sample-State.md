@@ -1,5 +1,5 @@
 [Home](Home)
-js```
+```js
 state: {
   entities: {
     users: {
